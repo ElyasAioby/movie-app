@@ -50,6 +50,7 @@ export const getTrendingMovies = async () => {
 
         return result.documents ?? [];
     }catch (error) {
-        console.error(error)
+        console.error(error);
+        return [];
     }
 }
