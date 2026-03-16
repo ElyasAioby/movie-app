@@ -1,5 +1,6 @@
 {
   "name": "first-app",
+  "homepage": "https://ElyasAioby.github.io/movie-app/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
